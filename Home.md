@@ -1,6 +1,19 @@
-**NOTE: some content in this wiki applies only to 0.12 and earlier versions. For official documentation on 0.13 and later, see http://docs.nwjs.io**
+## Downloads
 
-Here is the Wiki, the encyclopedia of nw.js. I know most of you just don't read documentation, but please at least skim the content, you could find answers to most of your questions here.
+* **v0.53.0:** (Apr 27, 2021, based off of Node.js v15.14.0, Chromium 90.0.4430.93) : [release notes](https://nwjs.io/blog/v0.53.0/)
+
+* Linux: [32bit](https://dl.nwjs.io/v0.53.0/nwjs-v0.53.0-linux-ia32.tar.gz) / [64bit](https://dl.nwjs.io/v0.53.0/nwjs-v0.53.0-win-x64.zip)
+
+* Windows: [32bit](https://bit.ly/2Rfjaqm) / [64bit](https://bit.ly/3okSyAs)
+
+* Mac 10.10+: [64bit](https://dl.nwjs.io/v0.53.0/nwjs-v0.53.0-osx-x64.zip)
+
+* Use [Legacy build](http://nwjs.io/downloads/) for Win XP and early OSX.
+
+* **latest nightly build from git tip:** https://dl.nwjs.io/live-build/
+
+* [Previous versions](https://dl.nwjs.io/); See [the mapping file](https://nwjs.io/versions.json) for the version info in previous releases.
+
 
 ## For Users
 
