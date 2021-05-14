@@ -4,7 +4,7 @@ The following steps will allow viewing console logging from the full application
 
 2. Install the NW.js SDK and ensure `nw` is in your path.
 
-3. Add the following to the package.json in the 'ui' directory of the production build:
+3. Add the following to the package.json of the NW.js application:
 ```json
   "chromium-args": "--enable-logging=stderr",
 ```
@@ -35,4 +35,4 @@ proc.on("exit", function() {
 });
 ```
 
-5. Run `node /path/to/debug.js` from within the 'ui' directory (where package.json is located).
+5. Run `node /path/to/debug.js` from within the directory where package.json is located.
