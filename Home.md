@@ -87,6 +87,7 @@
 * [[Debugging with Sublime Text 2 and 3]]
 * [[The nw protocol]]
 * [[Crash dump]]
+* [[Full Console Logging]]
 
 **Traps:**
 * [[Console and timers]]
