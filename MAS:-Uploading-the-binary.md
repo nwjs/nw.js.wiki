@@ -17,6 +17,8 @@ cd $APP_DIR && productbuild --component "$APP_NAME.app" /Applications --sign $ID
 
 ### Uploading
 
+**Note:** As of Xcode 11, Application Loader is no longer included with Xcode. You may download the new [Transporter](https://apps.apple.com/app/transporter/id1450874784) app from Mac App Store.
+
 Open `/Applications/Xcode.app/Contents/Applications/Application Loader.app`, and choose *Deliver your app*:
 
 ![Capture](mas-screenshots/app_loader.jpg)
