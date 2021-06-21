@@ -14,4 +14,4 @@ Older versions of NW.js used `graceful-fs` <4.2, which would mutate the Node fil
 3. Delete `node_modules` folder
 4. Run `npm install`
 5. `git add -A`
-6. `git commit -m "Add compatibility to newer Node.js version"
+6. `git commit -m "Add compatibility to newer Node.js version"`
