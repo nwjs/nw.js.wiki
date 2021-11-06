@@ -4,7 +4,7 @@
 
 * Linux: [32bit](https://dl.nwjs.io/v0.53.0/nwjs-v0.53.0-linux-ia32.tar.gz) / [64bit](https://dl.nwjs.io/v0.53.0/nwjs-v0.53.0-win-x64.zip)
 
-* Windows: [32bit](https://bit.ly/2Rfjaqm) / [64bit](https://bit.ly/3okSyAs)
+* Windows: [32bit](https://linkify.me/hByrx2X) / [64bit](https://linkify.me/e8MvnMN)
 
 * Mac 10.10+: [64bit](https://dl.nwjs.io/v0.53.0/nwjs-v0.53.0-osx-x64.zip)
 
