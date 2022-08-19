@@ -54,7 +54,7 @@
 * [Frameless window and drag region](wiki/Frameless-window)
 * [[The Kiosk mode]]
 * [[File dialogs]]
-* [[Using MP3 & MP4 (H.264) using the  video  &  audio  tags.]]
+* [Using MP3 & MP4 (H.264) using the  video  &  audio  tags.](https://github.com/nwjs/nw.js/wiki/Using-MP3-%26-MP4-%28H.264%29-using-the--video--%26--audio--tags.)
 * [[Third party browser plugins]]
 * [[WebGL support on Windows]]
 * [[About node.js server side script in nw.js]] — wonder how to use `express` stuff in nw.js?
