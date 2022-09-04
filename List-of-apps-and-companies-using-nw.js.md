@@ -4,6 +4,12 @@ Here is the list of apps and companies using NW.js. You can add your application
 
 ## Apps
 
+### [SAPOMETER](https://sapometer.com/)
+
+SAPOMETER is an offline dashboard platform for building powerful real-time IT dashboards for your team which support or monitoring SAP Applications, [official website](https://sapometer.com).
+
+![Screenshot of SAPOMETER 2.4.1](https://sapometer.com/assets/images/main1.png)
+
 ### [RPGmod](https://peq42.itch.io/rpgmod)
 
 RPGmod  is a simple yet very customizable  2D sandbox game made using RPG Maker MV.  Coming with 3 default maps(Zombies, Battle Royal and Free for All) for multiplayer and 2 for singleplayer(VS Twitch and Tower defense), the game also allows anyone to make their own custom maps for free!
