@@ -29,6 +29,10 @@ http://code.google.com/p/google-breakpad/wiki/GettingStartedWithBreakpad
 
 Symbols file of official node-webkit binary is provided staring from 0.8.0. It can be downloaded from:
 
+https://dl.nwjs.io/
+
+You can also try a Node.js implemented tool from the community: [@licq/nwjs-minidump](https://www.npmjs.com/package/@licq/nwjs-minidump).
+
 ## Trigger the crash for testing ##
 
 To test the crash dump feature, 2 API functions are added in 0.8.0 to trigger the crash on purpose: `App.crashBrowser()` and `App.crashRenderer()`. They crash the browser process and the renderer process respectively.
