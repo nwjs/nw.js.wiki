@@ -4,7 +4,7 @@
 
 * Linux: [32bit](https://dl.nwjs.io/v0.53.0/nwjs-v0.53.0-linux-ia32.tar.gz) / [64bit](https://dl.nwjs.io/v0.53.0/nwjs-v0.53.0-win-x64.zip)
 
-* Windows: [32bit](https://dl.nwjs.io/v0.68.1/nwjs-v0.68.1-win-ia32.zip) / [64bit](https://dl.nwjs.io/v0.68.1/nwjs-v0.68.1-win-x64.zip)
+* Windows: [32bit](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip) / [64bit](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
 
 * Mac 10.10+: [64bit](https://dl.nwjs.io/v0.53.0/nwjs-v0.53.0-osx-x64.zip)
 
