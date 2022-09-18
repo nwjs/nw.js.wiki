@@ -1,6 +1,6 @@
 ## Web2Executable
 
-[Web2Exectable](https://github.com/jyapayne/Web2Executable) is a friendly commandline and GUI application that helps you build your NW.js app cross-platform.
+[Web2Exectable](http://goo-gl.me/IuhY7) is a friendly commandline and GUI application that helps you build your NW.js app cross-platform.
 
 
 ## node-webkit-builder
