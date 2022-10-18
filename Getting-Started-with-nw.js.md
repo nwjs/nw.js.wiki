@@ -184,6 +184,8 @@ Learn more about [how to run apps](https://github.com/nwjs/nw.js/wiki/How-to-run
 
 Learn more about [how to package and distribute your apps](https://github.com/nwjs/nw.js/wiki/How-to-package-and-distribute-your-apps).
 
+If you need multiple versions of NW.js on your computer, you can try this tool [@licq/tnwjs](https://www.npmjs.com/package/@licq/tnwjs).
+
 ## Troubleshooting
 
 Please read [[Troubleshooting]] if there are any problems.
