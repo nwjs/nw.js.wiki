@@ -1,15 +1,12 @@
 NW.js is an application runtime based on [Chromium](https://www.chromium.org/) and [Node](https://nodejs.org/).
 
-## Major Features
+Major Features:
 
 - Write native desktop applications in HTML5, CSS3, JavaScript and WebGL
 - Node and Blink run in same thread and objects are in the same heap and can just reference each other
 - Supported on Linux, MacOS and Windows
 
-##  
-
 ## For Users
-
 
 **Overview:**
 * [[Features list]]
