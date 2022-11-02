@@ -1,19 +1,12 @@
-## Downloads
+NW.js is an application runtime based on [Chromium](https://www.chromium.org/) and [Node](https://nodejs.org/).
 
-* **v0.53.0:** (Apr 27, 2021, based off of Node.js v15.14.0, Chromium 90.0.4430.93) : [release notes](https://nwjs.io/blog/v0.53.0/)
+## Major Features
 
-* Linux: [32bit](https://dl.nwjs.io/v0.53.0/nwjs-v0.53.0-linux-ia32.tar.gz) / [64bit](https://dl.nwjs.io/v0.53.0/nwjs-v0.53.0-win-x64.zip)
+- Write native desktop applications in HTML5, CSS3, JavaScript and WebGL
+- Node and Blink run in same thread and objects are in the same heap and can just reference each other
+- Supported on Linux, MacOS and Windows
 
-* Windows: [32bit](https://dl.nwjs.io/v0.68.1/nwjs-v0.68.1-win-ia32.zip) / [64bit](https://dl.nwjs.io/v0.68.1/nwjs-v0.68.1-win-x64.zip)
-
-* Mac 10.10+: [64bit](https://dl.nwjs.io/v0.53.0/nwjs-v0.53.0-osx-x64.zip)
-
-* Use [Legacy build](http://nwjs.io/downloads/) for Win XP and early OSX.
-
-* **latest nightly build from git tip:** https://dl.nwjs.io/live-build/
-
-* [Previous versions](https://dl.nwjs.io/); See [the mapping file](https://nwjs.io/versions.json) for the version info in previous releases.
-
+##  
 
 ## For Users
 
