@@ -24,6 +24,7 @@ Major Features:
 * [Chinese document based English wiki for Chinese users(中文文档)](http://www.cnblogs.com/xuanhun/category/568577.html)
 * [nw.js wiki for Korean users(한국어 nw.js 위키)](https://github.com/composite/nw.js/wiki)
 * [NW.js in Action - Book by Paul B. Jensen](http://www.manning.com/jensen/) (Link to the [Chapter 1](http://www.manning.com/jensen/NWjsinAction_MEAP_ch1.pdf))
+* [Chinese document based English document (中文文档)](https://nwjs-docs.readthedocs.io/zh/latest/)
 
 **Packaging and distribution:**
 * [[How to package and distribute your apps]]
