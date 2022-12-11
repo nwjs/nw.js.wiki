@@ -4,6 +4,16 @@ Here is the list of apps and companies using NW.js. You can add your application
 
 ## Apps
 
+### [iYo Image Converter](https://github.com/ssnangua/iyo-image-converter)
+
+A free native image converter:
+
+- Convert / Tiny / Resize / Crop / Rotate image
+- Supported image formats: `.png`,`.jpg`,`.jpeg`,`.webp`,`.gif`,`.tif`,`.tiff`,`.avif`,`.heif`,`.bmp`,`.ico`,`.svg`, animated GIF/WebP/APNG
+- Filter Tool / Anime Tool / ICO Tool / PDF Tool / Mirage Tank
+
+![iYo Image Converter](https://raw.githubusercontent.com/ssnangua/iyo-image-converter/main/screenshots/en_convert.jpg)
+
 ### [SAPOMETER](https://sapometer.com/)
 
 SAPOMETER is an offline dashboard platform for building powerful real-time IT dashboards for your team which support or monitoring SAP Applications, [official website](https://sapometer.com).
