@@ -6,6 +6,7 @@ Features marked with `node only` means that only `Node frames` can do this. `Nor
 
 ### setting value of file input element (node only)
 ```javascript
+// This behaviour is currently broken. See https://github.com/nwjs/nw.js/issues/7958
 var f = new File('/path/to/file', 'name');
 var files = new FileList();
 files.append(f);
