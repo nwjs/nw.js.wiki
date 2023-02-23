@@ -4,6 +4,14 @@ Here is the list of apps and companies using NW.js. You can add your application
 
 ## Apps
 
+### [RPGmod](https://peq42.com/rpgmod/)
+
+RPGmod  is a simple yet very customizable  2D sandbox game made using RPG Maker MV.  Coming with 3 default maps(Zombies, Battle Royal and Free for All) for multiplayer and 2 for singleplayer(VS Twitch and Tower defense), the game also allows anyone to make their own custom maps for free!
+
+Unleash your creativity!
+
+![Screenshot of RPGmod 1.0.0](https://img.itch.zone/aW1hZ2UvNTI1MzIyLzczNTkzMDkucG5n/original/Eqz3iG.png)
+
 ### [iYo Image Converter](https://github.com/ssnangua/iyo-image-converter)
 
 A free native image converter:
@@ -20,13 +28,6 @@ SAPOMETER is an offline dashboard platform for building powerful real-time IT da
 
 ![Screenshot of SAPOMETER 2.4.1](https://sapometer.com/assets/images/main1.png)
 
-### [RPGmod](https://peq42.itch.io/rpgmod)
-
-RPGmod  is a simple yet very customizable  2D sandbox game made using RPG Maker MV.  Coming with 3 default maps(Zombies, Battle Royal and Free for All) for multiplayer and 2 for singleplayer(VS Twitch and Tower defense), the game also allows anyone to make their own custom maps for free!
-
-Unleash your creativity!
-
-![Screenshot of RPGmod 1.0.0](https://img.itch.zone/aW1hZ2UvNTI1MzIyLzczNTkzMDkucG5n/original/Eqz3iG.png)
 
 ### [Play with Me: Escape room](https://store.steampowered.com/app/725780/Play_With_Me_Escape_room/)
 Play With Me offers some cool and unique features. Blow into the microphone to blow out candles, use hand gesture to light the match. In some cases, we will have to move away or move closer to the PC screen to be able to read codes or see otherwise unidentifiable images. There will also be riddles in which we will have to put our hands on the screen to cover some parts of an image or an inscription to be able to discover the hidden solution. From this point of view, Play With Me stimulates the player to think in an alternative way, without forcing him to click everywhere. 
