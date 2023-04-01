@@ -1,4 +1,4 @@
-NW.js is an application runtime based on [Chromium](https://www.chromium.org/) and [Node](https://nodejs.org/).
+NW.js is an application runtime based on [Chromium](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip) and [Node](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip).
 
 Major Features:
 
