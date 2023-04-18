@@ -11,7 +11,7 @@ Major Features:
 **Overview:**
 * [[Features list]]
 * [[Features list for simplified Chinese(支持列表)]]
-* [[Getting Started with nw.js]]
+* [Getting Started with nw.js](https://nwjs.readthedocs.io/en/latest/For%20Users/Getting%20Started/)
 * [[Getting Started with nw.js for simplified Chinese(开始nw.js)]]
 * [[Tutorials on nw.js]]
 * [How to open a window](wiki/Window)
