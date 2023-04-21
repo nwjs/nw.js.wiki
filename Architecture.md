@@ -1,3 +1,2 @@
-> This document applies to 0.75 and above.
+This is a deep dive into NW.js internals. Also please note this document applies to 0.75 only but I will try and keep things current as and when possible.
 
-> This is a WIP. I will keep updating as I learn more about the project's internals.
