@@ -91,3 +91,4 @@ Major Features:
 * [[Downloads of old versions]]
 * [[List of apps and companies using nw.js]]
 * [[Windows-Installer]]
+* [[Architecture]]
