@@ -8,7 +8,7 @@ This is a false positive. Please submit the file to Windows to report it as such
 
 `https://www.microsoft.com/en-us/wdsi/filesubmission`
 
-### Window does not launch or is unstable after launching on Linux
+### Application window does not launch or is unstable on Linux
 
 There can be many reasons for this.
 
