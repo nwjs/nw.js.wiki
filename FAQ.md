@@ -29,3 +29,14 @@ Via command line:
 ```shell
 /path/to/nw . --disable-gpu
 ```
+
+### GUI does not launch with `Opening in existing browser session.` message on Linux
+
+NW.js based apps are singletons. This means that successive launches will terminate immediately.
+
+To kill the existing NW.js process:
+
+1. `ps aux` to find the `pid`
+2. `kill XXXX` where XXXX is the `pid`.
+
+Refs: https://github.com/streamlink/streamlink-twitch-gui/issues/695#issuecomment-565476126
