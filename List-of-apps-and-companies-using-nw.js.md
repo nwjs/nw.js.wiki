@@ -4,9 +4,9 @@ Here is the list of apps and companies using NW.js. You can add your application
 
 ## Apps
 
-### [RPGmod](https://peq42.com/rpgmod/)
+### [RPGmod](https://peq42.com/projects/rpgmod/)
 
-RPGmod  is a simple yet very customizable  2D sandbox game made using RPG Maker MV.  Coming with 3 default maps(Zombies, Battle Royal and Free for All) for multiplayer and 2 for singleplayer(VS Twitch and Tower defense), the game also allows anyone to make their own custom maps for free!
+RPGmod is a simple yet very customizable  2D sandbox game made using RPG Maker MV. Coming with 3 default maps(Zombies, Battle Royal and Free for All) for multiplayer and 2 for singleplayer(VS Twitch and Tower defense), the game also allows anyone to make their own custom maps for free!
 
 Unleash your creativity!
 
