@@ -40,3 +40,11 @@ To kill the existing NW.js process:
 2. `kill XXXX` where XXXX is the `pid`.
 
 Refs: https://github.com/streamlink/streamlink-twitch-gui/issues/695#issuecomment-565476126
+
+### NW.js does not launch on MacOS.
+
+On MacOS, unsigned binaries may not run. The quarantine flag will have to be cleared.
+
+```shell
+sudo xattr -r -d com.apple.quarantine /path/to/nwjs.app
+```
