@@ -1,54 +1,93 @@
- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT6KajqLTWHtTo6IGAvWSrRetJU_fCTeLJGg&s" alt="Our Team / Project">
+``NW.js is an application runtime based on Chromium and Node.
 
-  <h1>We're a small team building open-source for everyone</h1>
+Major Features:
 
-  <p>Hey! We're 9 developers and designers building something we believe in — free, open tools made to help real people.</p>
-  <p>We've been working on this project in our spare time, late at night, on weekends. It's grown into something bigger than we ever expected.</p>
-  <p>But now... we're hitting a wall.</p>
+- Write native desktop applications in HTML5, CSS3, JavaScript and WebGL
+- Node and Blink run in same thread and objects are in the same heap and can just reference each other
+- Supported on Linux, MacOS and Windows
 
-  <h1>💸 Why we need help</h1>
+## For Users
 
-  <p>Hosting, tools, testing — it all costs. And right now, we're running on passion alone. Some of us are burning out. Some are considering dropping out just to stay afloat.</p>
-  <p>We don't want that. We want to keep building. For you. For everyone.</p>
+**Overview:**
+* [[Features list]]
+* [[Features list for simplified Chinese(支持列表)]]
+* [Getting Started with nw.js](https://nwjs.readthedocs.io/en/latest/For%20Users/Getting%20Started/)
+* [[Getting Started with nw.js for simplified Chinese(开始nw.js)]]
+* [[Tutorials on nw.js]]
+* [How to open a window](wiki/Window)
+* [[How to run apps]]
+* [[Using Node modules]]
+* [[Differences of JavaScript contexts]]
+* [[Troubleshooting]]
+* [[Security]]
+* [Sample applications](https://github.com/zcbenz/nw-sample-apps)
+* [Chinese document based English wiki for Chinese users(中文文档)](http://www.cnblogs.com/xuanhun/category/568577.html)
+* [nw.js wiki for Korean users(한국어 nw.js 위키)](https://github.com/composite/nw.js/wiki)
+* [NW.js in Action - Book by Paul B. Jensen](http://www.manning.com/jensen/) (Link to the [Chapter 1](http://www.manning.com/jensen/NWjsinAction_MEAP_ch1.pdf))
+* [Chinese document based English document (中文文档)](https://nwjs-docs.readthedocs.io/zh/latest/)
 
-  <h1> Support us if you can</h1>
+**Packaging and distribution:**
+* [[How to package and distribute your apps]]
+* [[Mac App Store (MAS) Submission Guideline]]
 
-  <p>If our project helped you — or if you just believe in open-source — please consider supporting us.</p>
-  
-# ❤️ Support Our Open-Source Project
+**Library Reference:**
+* [[Manifest format]] — the format of `package.json`
+* [[Native UI API Manual]] — nw.js API for native UI controls
+* [[Changes related to Node]] — Things added/changed to Node API after bring in DOM
+* [[Changes to DOM]] — Things changed to DOM to support native app better
+* [io.js Manual & Documentation](https://iojs.org/api/)
 
-## Bitcoin (BTC)
-**Address:**  
-`bc1qm0mwdqqnflahn5rvjzhwexdpg7ehqcmv6nz6ve`
+**Advanced:**
+* [Use app protocol to migrate code from your web site](wiki/App-protocol)
+* [[Build native modules with nw-gyp]]
+* [Command line arguments of 'nw' executable](wiki/Command-line-switches)
+* [[mini browser in iframe]]
+* [Frameless window and drag region](wiki/Frameless-window)
+* [[The Kiosk mode]]
+* [[File dialogs]]
+* [Using MP3 & MP4 (H.264) using the  video  &  audio  tags.](https://github.com/nwjs/nw.js/wiki/Using-MP3-%26-MP4-%28H.264%29-using-the--video--%26--audio--tags.)
+* [[Third party browser plugins]]
+* [[WebGL support on Windows]]
+* [[About node.js server side script in nw.js]] — wonder how to use `express` stuff in nw.js?
+* [[Get version of nw.js in app]]
+* [What if Node's require() conflicts with the same name in your code (e.g. RequireJS) ?](wiki/faq-name-conflict)
+* [[Protect JavaScript source code with v8 snapshot]]
+* [[The solution of lacking libudev.so.0]]
+* [Icons](wiki/Icons)
+* [Shell](wiki/Shell) — a collection of APIs that do desktop related jobs
+* [[Devtools jail feature]] -- useful for IDE developers
+* [[Application auto building scripts for Linux Windows and OSX]]
+* [[Handling files and arguments]]
+* [[Livereload nw.js on changes]]
+* [[Window-menu]]
+* [[Making your app start at user login (OS X)]]
 
-## Ethereum (ETH)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+**Testing**
+* [The Testing framework for your application running on nw.js](wiki/chromedriver)
+* [The Testing work for nw.js](wiki/Testing)
 
-## USDT (TRC20)
-**Address:**  
-`TSbcfj5jbjsjhtGYoStynS6sQHVkYcgxCn`
+**HTML5 Features:**
+* [[Play with window]]
+* [[Dragging files into page]]
+* [[Save persistent data in app]]
+* [[Control camera and microphone with getUserMedia API]]
+* [[Use datalist for auto completion]]
 
-## USDT (ERC20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+**Debugging:**
+* [[Debugging with devtools]]
+* [[Debugging with Sublime Text 2 and 3]]
+* [[The nw protocol]]
+* [[Crash dump]]
+* [[Full Console Logging]]
 
-## BNB Smart Chain (BEP20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+**Traps:**
+* [[Console and timers]]
+* [[Transfer objects between window and node]]
 
-## Litecoin (LTC)
-**Address:**  
-`LhtaLLebncPRBSQFHLqYL1xvEe6Lo7x891`
+## For Developers
 
-## Solana (SOL)
-**Address:**  
-`2xmmxL8DPNu5dUH84iBWTGXFRbWmUc1fp8L4YEx7bLRZ`
-
-
-  
-**Even a small donation helps us stay alive and keep improving. No pressure. Just thanks for being here.**
-
-  
-<p>The Dev Team — We work for you, thank you for your support!
-</p> 
+* [[Building nw.js]]
+* [[How node.js is integrated with Chromium]]
+* [[Downloads of old versions]]
+* [[List of apps and companies using nw.js]]
+* [[Windows-Installer]]
